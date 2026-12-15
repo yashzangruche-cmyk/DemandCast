@@ -1,0 +1,1 @@
+The data generator writes `demand_history.csv` here. Generated CSVs are ignored by Git. Use public, licensed or synthetic data only.\n
